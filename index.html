@@ -167,6 +167,7 @@ section.block{padding-block:104px 0}
 
 /* Projets terrain */
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid3.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;min-width:0}
 .card .pi{width:46px;height:46px;border-radius:12px;background:var(--gold-soft);color:var(--gold);display:grid;place-items:center;margin-bottom:18px}
 .card .pi .ic{width:22px;height:22px}
@@ -298,7 +299,7 @@ footer a{color:var(--muted)}
   .profile .pbi{left:auto;right:16px;top:16px}
   .profile .exp{right:16px}
   .stats{grid-template-columns:1fr 1fr}
-  .values,.grid3{grid-template-columns:1fr}
+  .values,.grid3,.grid3.g2{grid-template-columns:1fr}
   .cols{grid-template-columns:1fr;gap:20px}
   .kpis{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
@@ -514,7 +515,21 @@ footer a{color:var(--muted)}
       </div>
     </article>
 
-    <div class="grid3">
+    <div class="grid3 g2">
+      <article class="card">
+        <span class="pi"><svg class="ic"><use href="#i-target"/></svg></span>
+        <div class="tags"><span class="tag">Android</span><span class="tag">Console web</span><span class="tag">Supabase</span></div>
+        <h3>Œil du Manager : piloter les équipes de terrain</h3>
+        <p class="desc">Application que j'ai conçue et développée pour collecter les données de terrain même sans réseau, et suivre les équipes et les projets en temps réel.</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Application Android hors ligne, synchronisation automatique au retour du réseau</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Console web : tableau de bord, activité des agents, export Excel</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Formulaires créés par le chef de projet, envoyés aux téléphones des agents</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Trois rôles (responsable, chef de projet, agent) : chacun ne voit que ses projets</span></li>
+        </ul>
+        <div class="big"><b>3</b><span>rôles, des droits appliqués par la base de données</span></div>
+        <p class="foot"><a href="https://wa.me/22671612611?text=Bonjour%20Hamidou%2C%20je%20souhaite%20une%20d%C3%A9monstration%20d%27%C5%92il%20du%20Manager." target="_blank" rel="noopener">Demander une démonstration <svg class="ic" style="width:14px;height:14px"><use href="#i-arrow"/></svg></a></p>
+      </article>
       <article class="card">
         <span class="pi"><svg class="ic"><use href="#i-mobile"/></svg></span>
         <div class="tags"><span class="tag">Android</span><span class="tag">Hors ligne</span></div>
